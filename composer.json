@@ -1,0 +1,13 @@
+{
+    "name": "iamgoodbytes/figma-oop",
+    "description": "OOP practice project: drawing shapes with PHP classes",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Figma\\": "classes/Figma/"
+        }
+    }
+}
