@@ -1,5 +1,5 @@
 ## Team
-iamgoodbytes = jo
+|iamgoodbytes| Jo
 
 ## Installatie
 Voor de installatie van het project, volg de volgende stappen:
