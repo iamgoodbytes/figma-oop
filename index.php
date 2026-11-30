@@ -25,7 +25,7 @@
         $line->setPosition(50, 400);
         $line->setLength(200);
         $line->setRotation(30);
-    } catch (Error $e) {
+    } catch (\Throwable $e) {
        $error = $e->getMessage();
     }
 

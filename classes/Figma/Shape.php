@@ -32,6 +32,11 @@
          */ 
         public function setColor(string $color)
         {
+                // only allow a color name (red, blue, ...) or a hex code (#f00 or #ff0000)
+                // this blocks CSS injection like "red; position: fixed; ..."
+                if (!preg_match('/^(#[0-9a-fA-F]{3}|#[0-9a-fA-F]{6}|[a-zA-Z]+)$/', $color)) {
+                        throw new \InvalidArgumentException("Invalid color: {$color}");
+                }
                 $this->color = $color;
                 return $this;
         }
