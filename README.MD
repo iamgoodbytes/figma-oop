@@ -1,5 +1,7 @@
 ## Team
-|iamgoodbytes| Jo
+| Voornaam | GitHub |
+|---|---|
+| Jo | iamgoodbytes |
 
 ## Installatie
 Voor de installatie van het project, volg de volgende stappen:
