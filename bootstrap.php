@@ -1,9 +1,5 @@
 <?php
-    spl_autoload_register(function ($class_name) {
-        $file = __DIR__ . '/classes/' . str_replace('\\', '/', $class_name) . '.php';
-        if (file_exists($file)) {
-            require_once $file;
-        } else {
-            throw new Error("Class file for {$class_name} not found.");
-        }
-    });
+    // Composer builds the autoloader for us (run "composer install" first).
+    // It follows the PSR-4 rule from composer.json:
+    // namespace Figma\...  ->  folder classes/Figma/...
+    require_once __DIR__ . '/vendor/autoload.php';
