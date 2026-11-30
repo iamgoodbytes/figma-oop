@@ -9,5 +9,5 @@
         // Singleton check: both variables should point to the very same object
         echo $a === $b ? "Same connection both times (Singleton works)" : "Different connections?!";
     } catch (\Throwable $e) {
-        echo "Error: " . $e->getMessage();
+        echo "Error: " . \Figma\Security::xss($e->getMessage());
     }
