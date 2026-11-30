@@ -39,7 +39,7 @@
 </head>
 <body class="canvas">
     <?php if (isset($error)) :?>
-        <p class="error">Error: <?= $error ?></p>
+        <p class="error">Error: <?= \Figma\Security::xss($error) ?></p>
     <?php else: ?>
         <?php $shape->draw(); ?>
         <?php $rectangle->draw(); ?>

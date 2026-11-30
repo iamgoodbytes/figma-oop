@@ -6,7 +6,9 @@
 
         public function draw() {
             // draw a circle via CSS
-            echo "<div style='width: {$this->radius}px; height: {$this->radius}px; background-color: {$this->color}; border-radius: 50%; position: absolute; left: {$this->x}px; top: {$this->y}px;'></div>";
+            // escape the color before printing it (XSS protection)
+            $color = Security::xss($this->color);
+            echo "<div style='width: {$this->radius}px; height: {$this->radius}px; background-color: {$color}; border-radius: 50%; position: absolute; left: {$this->x}px; top: {$this->y}px;'></div>";
         }
         /**
          * Get the value of radius
